@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Authentication</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Container for Login/Register -->
+  <div class="container">
+    <!-- Register Page -->
+    <div id="registerPage" class="box hidden">
+      <h2>Create Account</h2>
+      <input type="text" id="regEmail" placeholder="Email"><br>
+      <input type="password" id="regPassword" placeholder="Password"><br>
+      <button onclick="register()">Register</button>
+      <p style="font-weight: bold;">Already have an account? <a href="#" onclick="showLogin()" style="color: #f9e84f;">Login here</a></p>
+    </div>
+
+    <!-- Login Page -->
+    <div id="loginPage" class="box">
+      <h2>Login</h2>
+      <input type="text" id="loginEmail" placeholder="Email"><br>
+      <input type="password" id="loginPassword" placeholder="Password"><br>
+      <button onclick="login()">Login</button>
+      <p style="font-weight: bold;">Don’t have an account? <a href="#" onclick="showRegister()" style="color: #f9e84f;">Register here</a></p>
+    </div>
+  </div>
+
+  <!-- Secure Page (shown after login) -->
+  <div id="securePage" class="secure hidden">
+    <h2>Welcome 🎉</h2>
+    <p>You are logged in and can access this secure page.</p>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
